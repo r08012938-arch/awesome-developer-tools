@@ -21,7 +21,7 @@ The goal is to help developers discover useful tools for coding, testing, debugg
 
 🧪 Testing
 
-- Add useful free testing tools here.
+- "Prism" (https://thamaraiselvans2005.github.io/prism/#catalog-demo) — Check translation files for missing keys, empty labels and changed placeholders.
 
 🌐 API Tools
 
