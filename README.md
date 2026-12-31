@@ -13,6 +13,7 @@ The goal is to help developers discover useful tools for coding, testing, debugg
 
 - "GitHub" (https://github.com/) — Platform for hosting and collaborating on software.
 - "GitLab" (https://gitlab.com/) — DevOps and source-code collaboration platform.
+- "Zipline" (https://zipline.fast/) — Linux runners for GitHub Actions jobs, with 12,000 free vCPU-minutes a month.
 
 📚 Documentation
 
